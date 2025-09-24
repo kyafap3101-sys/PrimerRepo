@@ -1,5 +1,5 @@
 function saludar() {
-    return hola_mundo
+    return 
 }
 
 saludar()
