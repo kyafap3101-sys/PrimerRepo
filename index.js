@@ -1,5 +1,5 @@
-function saludar() {
-    return 
+function saludar(nombre) {
+    console.log("¡Hola, " + nombre + "!")
 }
 
-saludar()
+saludar("Andres")
